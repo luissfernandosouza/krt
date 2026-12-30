@@ -1,0 +1,6 @@
+{
+  "name": "Kombuca Racing Team (KRT)",
+  "description": "Official motorsport website for Kombuca Racing Team (KRT) - F4 Karting team racing with Kart Mini R2 #948.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
