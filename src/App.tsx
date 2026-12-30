@@ -36,7 +36,7 @@ export default function App() {
         <ContactSection />
       </main>
 
-      {/* 7. Modern Motorsport Footer */}
+      {/* 6. Modern Motorsport Footer */}
       <Footer />
     </div>
   );

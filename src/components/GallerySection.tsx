@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { ChevronLeft, ChevronRight, Maximize2, X, Play, Pause } from 'lucide-react';
 import { GALLERY_ITEMS } from '../data/krtData';
-import { GalleryItem } from '../types';
 
 export const GallerySection: React.FC = () => {
   const [currentIndex, setCurrentIndex] = useState(0);

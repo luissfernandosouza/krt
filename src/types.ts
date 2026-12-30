@@ -1,16 +1,3 @@
-export interface TeamValue {
-  id: string;
-  title: string;
-  description: string;
-  iconName: string;
-}
-
-export interface KartSpec {
-  category: string;
-  value: string;
-  detail: string;
-}
-
 export interface GalleryItem {
   id: string;
   title: string;
@@ -23,18 +10,6 @@ export interface GalleryItem {
   caption: string;
 }
 
-export interface NewsItem {
-  id: string;
-  title: string;
-  slug: string;
-  date: string;
-  category: string;
-  summary: string;
-  content: string[];
-  image: string;
-  readTime: string;
-}
-
 export interface Sponsor {
   id: string;
   name: string;
@@ -43,13 +18,4 @@ export interface Sponsor {
   category: string;
   website?: string;
   isPlaceholder?: boolean;
-}
-
-export interface ContactFormState {
-  name: string;
-  email: string;
-  phone: string;
-  subject: string;
-  inquiryType: 'general' | 'sponsorship' | 'press' | 'fan';
-  message: string;
 }
